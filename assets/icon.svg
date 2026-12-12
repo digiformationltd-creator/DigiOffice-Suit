@@ -1,0 +1,40 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="24" y1="16" x2="232" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="55%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#4338CA" />
+    </linearGradient>
+    <linearGradient id="sheetGrad" x1="68" y1="54" x2="184" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#EEF2FF" />
+    </linearGradient>
+    <linearGradient id="foldGrad" x1="142" y1="54" x2="176" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DBEAFE" />
+      <stop offset="100%" stop-color="#BFDBFE" />
+    </linearGradient>
+    <filter id="softShadow" x="50" y="42" width="164" height="184" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#1E1B4B" flood-opacity="0.22" />
+    </filter>
+  </defs>
+
+  <!-- Simple Rounded Squircle Base -->
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bgGrad)" />
+  <rect x="10" y="10" width="236" height="236" rx="54" stroke="rgba(255,255,255,0.22)" stroke-width="2" />
+
+  <!-- Subtle Back Sheet (represents unified Office Suite) -->
+  <rect x="86" y="44" width="106" height="138" rx="14" fill="rgba(255,255,255,0.26)" />
+
+  <!-- Clean Front Document Sheet with Folded Corner -->
+  <g filter="url(#softShadow)">
+    <path d="M68 74C68 65.1634 75.1634 58 84 58H142L176 92V190C176 198.837 168.837 206 160 206H84C75.1634 206 68 198.837 68 190V74Z" fill="url(#sheetGrad)" />
+    <!-- Folded Corner -->
+    <path d="M142 58V80C142 86.6274 147.373 92 154 92H176L142 58Z" fill="url(#foldGrad)" />
+  </g>
+
+  <!-- Simple Clean Document Content Bars -->
+  <rect x="88" y="106" width="50" height="12" rx="6" fill="#2563EB" />
+  <rect x="88" y="132" width="68" height="10" rx="5" fill="#94A3B8" fill-opacity="0.55" />
+  <rect x="88" y="154" width="68" height="10" rx="5" fill="#94A3B8" fill-opacity="0.55" />
+  <rect x="88" y="176" width="44" height="10" rx="5" fill="#94A3B8" fill-opacity="0.55" />
+</svg>

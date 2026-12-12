@@ -10,6 +10,22 @@
     "dist/**/*",
     "dist-electron/**/*"
   ],
+  "fileAssociations": [
+    { "ext": "pdf", "name": "DigiOffice PDF Document", "mimeType": "application/pdf", "role": "Editor" },
+    { "ext": "docx", "name": "DigiOffice Word Document", "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document", "role": "Editor" },
+    { "ext": "xlsx", "name": "DigiOffice Excel Workbook", "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", "role": "Editor" },
+    { "ext": "xlsm", "name": "DigiOffice Macro-Enabled Workbook", "role": "Editor" },
+    { "ext": "xls", "name": "DigiOffice Excel 97-2003 Workbook", "role": "Editor" },
+    { "ext": "csv", "name": "DigiOffice CSV Spreadsheet", "mimeType": "text/csv", "role": "Editor" },
+    { "ext": "tsv", "name": "DigiOffice TSV Spreadsheet", "role": "Editor" },
+    { "ext": "pptx", "name": "DigiOffice Presentation", "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation", "role": "Editor" },
+    { "ext": "md", "name": "DigiOffice Markdown Document", "mimeType": "text/markdown", "role": "Editor" },
+    { "ext": "markdown", "name": "DigiOffice Markdown Document", "role": "Editor" },
+    { "ext": "txt", "name": "DigiOffice Text Document", "mimeType": "text/plain", "role": "Editor" },
+    { "ext": "json", "name": "DigiOffice JSON Document", "mimeType": "application/json", "role": "Editor" },
+    { "ext": "html", "name": "DigiOffice HTML Document", "mimeType": "text/html", "role": "Editor" },
+    { "ext": "htm", "name": "DigiOffice HTML Document", "mimeType": "text/html", "role": "Editor" }
+  ],
   "win": {
     "target": [
       {

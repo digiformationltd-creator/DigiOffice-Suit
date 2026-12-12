@@ -10,7 +10,7 @@
 [![Architecture](https://img.shields.io/badge/Architecture-32--Bit%20(x86)%20%26%2064--Bit%20(x64)-00b0ff?style=for-the-badge)](https://www.digibizos.co.uk/open-source)
 [![License](https://img.shields.io/badge/License-MIT-success?style=for-the-badge)](LICENSE)
 [![Company](https://img.shields.io/badge/Official%20Release-DIGIFORMATION%20LTD%20(UK%20%2316994903)-purple?style=for-the-badge)](https://www.digibizos.co.uk)
-[![Trial](https://img.shields.io/badge/DIGI%20BIZ%20OS-3--Day%20Free%20Trial-orange?style=for-the-badge)](https://www.digibizos.co.uk/pricing)
+[![Trial](https://img.shields.io/badge/DIGI%20BIZ%20OS-30--Day%20Free%20Trial-orange?style=for-the-badge)](https://www.digibizos.co.uk/pricing)
 
 <p align="center">
   <img src="assets/digioffice-dashboard.png" alt="DigiOffice Suite Official Desktop Interface - Alpine Mountain Horizon & Sheesha Frosted Glass" width="100%" style="border-radius: 12px; box-shadow: 0 12px 36px rgba(0,0,0,0.3); border: 1px solid rgba(59, 130, 246, 0.3);" />
@@ -32,10 +32,10 @@
 All verified production installers are distributed exclusively through the official **DIGI BIZ OS Open-Source Portal**:
 
 ### ⚡ 1-Click Official Windows Installer (Download Portal)
-👉 **[🚀 Download DigiOffice Suite Setup (.exe)](https://www.digibizos.co.uk/open-source)** — Standalone 1-click Windows installer (64-Bit & 32-Bit Universal) with Sheesha frosted glass UI, Rust calculation engine, and automatic desktop shortcuts.
+👉 **[🚀 Download DigiOffice Suite v1.1.0 Setup (.exe)](https://www.digibizos.co.uk/open-source/digioffice)** — Standalone 1-click Windows installer (64-Bit & 32-Bit Universal) with multi-format Document Previewer, Sheesha frosted glass UI, Rust calculation engine, and native Windows File Associations.
 
-* 🚀 **[Download 64-Bit Edition (.exe)](https://www.digibizos.co.uk/open-source)** — For Windows 10 & 11 (64-Bit x64). High performance multi-core acceleration.  
-* ⚡ **[Download 32-Bit Universal Edition (.exe)](https://www.digibizos.co.uk/open-source)** — Universal compatibility for Windows 7 SP1, 8.1, 10, 11 (32-Bit x86 & 64-Bit).
+* 🚀 **[Download 64-Bit Edition (.exe)](https://www.digibizos.co.uk/open-source/digioffice)** — For Windows 10 & 11 (64-Bit x64). High performance multi-core acceleration.  
+* ⚡ **[Download 32-Bit Universal Edition (.exe)](https://www.digibizos.co.uk/open-source/digioffice)** — Universal compatibility for Windows 7 SP1, 8.1, 10, 11 (32-Bit x86 & 64-Bit).
 
 🌐 **[Explore All Open-Source Software on DIGI BIZ OS](https://www.digibizos.co.uk/open-source)**
 
@@ -74,7 +74,7 @@ Full native `.xlsx` spreadsheet workbook environment with formula evaluations (`
 
 Installing DigiOffice Suite is straightforward and requires zero complex configuration:
 
-1. **Visit the Official Open-Source Download Page**: Head over to our official portal: **[https://www.digibizos.co.uk/open-source](https://www.digibizos.co.uk/open-source)**.
+1. **Visit the Official Open-Source Download Page**: Head over to our official portal: **[https://www.digibizos.co.uk/open-source/digioffice](https://www.digibizos.co.uk/open-source/digioffice)**.
 2. **Select DigiOffice Suite**: Choose either the **64-Bit** (Windows 10/11) or **32-Bit Universal** (Windows 7/8/10/11) edition.
 3. **Download & Launch the Installer**: Run `DigiOffice-Suite-Setup-64Bit.exe` or `DigiOffice-Suite-Setup-32Bit.exe`.
 4. **Complete the Wizard**: Follow the standard Windows setup wizard (takes under 15 seconds). It will:
@@ -117,7 +117,7 @@ DigiOffice Suite is maintained by **DIGIFORMATION LTD** (UK Registered Company #
 
 Looking to automate your entire business operations with WhatsApp marketing, automated CRM pipelines, AI voice, and local lead generation?
 
-👉 **[Try DIGI BIZ OS — 3-Day Free Trial (£29 Lifetime Access)](https://www.digibizos.co.uk/pricing)**
+👉 **[Try DIGI BIZ OS — 30-Day Free Trial Worldwide (£19.99 Lifetime Access)](https://www.digibizos.co.uk/pricing)**
 
 Explore all official open-source tools:
 * 🌐 **Official Portal**: [https://www.digibizos.co.uk/open-source](https://www.digibizos.co.uk/open-source)

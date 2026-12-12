@@ -127,8 +127,44 @@ ipcMain.on("window:maximize", () => {
 });
 ipcMain.on("window:close", () => mainWindow?.close());
 
+const SUPPORTED_CLI_RE = /\.(docx|xlsx|xlsm|xls|csv|tsv|pptx|pdf|md|markdown|txt|json|html|htm)$/i;
+let pendingLaunchFiles: string[] = process.argv.filter((arg) => SUPPORTED_CLI_RE.test(arg));
+
+const gotSingleInstanceLock = app.requestSingleInstanceLock();
+if (!gotSingleInstanceLock) {
+  app.quit();
+} else {
+  app.on("second-instance", (_event, argv) => {
+    const incoming = argv.filter((arg) => SUPPORTED_CLI_RE.test(arg));
+    if (mainWindow) {
+      if (mainWindow.isMinimized()) mainWindow.restore();
+      mainWindow.show();
+      mainWindow.focus();
+      if (incoming.length > 0) {
+        mainWindow.webContents.send("file:openExternal", incoming[0]);
+      }
+    }
+  });
+}
+
+app.on("open-file", (event, filePath) => {
+  event.preventDefault();
+  if (!SUPPORTED_CLI_RE.test(filePath)) return;
+  if (mainWindow) {
+    mainWindow.webContents.send("file:openExternal", filePath);
+  } else {
+    pendingLaunchFiles.push(filePath);
+  }
+});
+
 app.whenReady().then(() => {
   createWindow();
+  if (pendingLaunchFiles.length > 0 && mainWindow) {
+    const firstFile = pendingLaunchFiles[0];
+    mainWindow.webContents.once("did-finish-load", () => {
+      mainWindow?.webContents.send("file:openExternal", firstFile);
+    });
+  }
 
   app.on("activate", () => {
     if (BrowserWindow.getAllWindows().length === 0) createWindow();

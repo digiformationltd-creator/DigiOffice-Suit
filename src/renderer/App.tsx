@@ -76,8 +76,24 @@ export default function App(): JSX.Element {
         <div className="flex flex-col gap-5">
           {/* Brand Lockup */}
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-slate-900 text-white shadow-md">
-              <span className="font-display font-black text-lg">D</span>
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl shadow-md overflow-hidden shrink-0">
+              <svg viewBox="0 0 256 256" className="h-10 w-10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="officeBg" x1="24" y1="16" x2="232" y2="240" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#3B82F6" />
+                    <stop offset="55%" stopColor="#2563EB" />
+                    <stop offset="100%" stopColor="#4338CA" />
+                  </linearGradient>
+                </defs>
+                <rect x="0" y="0" width="256" height="256" rx="56" fill="url(#officeBg)" />
+                <rect x="86" y="44" width="106" height="138" rx="14" fill="rgba(255,255,255,0.26)" />
+                <path d="M68 74C68 65.1634 75.1634 58 84 58H142L176 92V190C176 198.837 168.837 206 160 206H84C75.1634 206 68 198.837 68 190V74Z" fill="#FFFFFF" />
+                <path d="M142 58V80C142 86.6274 147.373 92 154 92H176L142 58Z" fill="#BFDBFE" />
+                <rect x="88" y="106" width="50" height="12" rx="6" fill="#2563EB" />
+                <rect x="88" y="132" width="68" height="10" rx="5" fill="#94A3B8" fillOpacity="0.55" />
+                <rect x="88" y="154" width="68" height="10" rx="5" fill="#94A3B8" fillOpacity="0.55" />
+                <rect x="88" y="176" width="44" height="10" rx="5" fill="#94A3B8" fillOpacity="0.55" />
+              </svg>
             </div>
             <div>
               <div className="flex items-center gap-1.5">
